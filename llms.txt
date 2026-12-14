@@ -1,0 +1,13 @@
+# Kestrel Point Domains — .AI Domains For Sale
+
+> Curated portfolio of 7 brandable .ai domain names for AI infrastructure, LLM routing, AI FinOps, cybersecurity, GPU benchmarks, and scheduling. All domains are registered at GoDaddy through August 2028 and sold exclusively via Afternic Buy It Now or 12-month Lease-to-Own. Updated December 14, 2026.
+
+## Available Domains
+
+- [calendared.ai](https://calendared.ai): $1,500 BIN ($125.00/mo LTO) — Autonomous AI scheduling, calendar agents, executive assistants, meeting orchestration. Expires Aug 19, 2028.
+- [routerflow.ai](https://routerflow.ai): $1,000 BIN ($83.33/mo LTO) — LLM inference routing, model gateways, multi-model orchestration, agentic workflow pipelines. Expires Aug 17, 2028.
+- [modelnomics.ai](https://modelnomics.ai): $1,000 BIN ($83.33/mo LTO) — AI FinOps, token unit economics, LLM cost optimization, inference margin analytics. Expires Aug 17, 2028.
+- [threatshark.ai](https://threatshark.ai): $900 BIN ($75.00/mo LTO) — AI cybersecurity, agentic SOC, automated pentesting, network threat detection, packet analysis. Expires Aug 18, 2028.
+- [foxhall.ai](https://foxhall.ai): $750 BIN ($62.50/mo LTO) — Boutique AI advisory, legal/wealth AI, defense tech, enterprise consulting brandable. Expires Aug 19, 2028.
+- [routerrank.ai](https://routerrank.ai): $750 BIN ($62.50/mo LTO) — LLM router benchmarks, model routing leaderboards, API latency and cost rankings. Expires Aug 11, 2028.
+- [gpurank.ai](https://gpurank.ai): $750 BIN ($62.50/mo LTO) — GPU cloud benchmarks, neocloud pricing comparisons, H100/B200 availability indexes. Expires Aug 11, 2028.
